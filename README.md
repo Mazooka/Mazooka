@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Mazooka
 - 👀 I’m interested in coding,reading
-- 🌱 I’m currently learning HTML,CSS,etc
+- 🌱 I’m currently learning Python
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm cool
 
